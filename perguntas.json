@@ -1,0 +1,1482 @@
+[
+  {
+    "q": "O que é mitose?",
+    "a": [
+      "Divisão celular que forma gametas",
+      "Divisão celular que gera duas células iguais",
+      "Processo que reduz o número de cromossomos pela metade",
+      "Divisão que forma esporos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é meiose?",
+    "a": [
+      "Divisão que forma duas células iguais",
+      "Divisão que ocorre apenas em bactérias",
+      "Divisão que forma quatro células haploides",
+      "Divisão usada para reparar tecidos"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual a principal diferença entre mitose e meiose?",
+    "a": [
+      "A meiose ocorre no crescimento; a mitose forma gametas",
+      "A mitose forma duas células; a meiose forma quatro",
+      "A mitose ocorre apenas em plantas",
+      "A meiose produz células diploides"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que são células diploides (2n)?",
+    "a": [
+      "Células com metade dos cromossomos",
+      "Células com material genético duplicado",
+      "Células com dois conjuntos de cromossomos",
+      "Células que não possuem núcleo"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde encontramos células diploides no corpo humano?",
+    "a": [
+      "Nos gametas",
+      "Nos neurônios, músculos e pele",
+      "Apenas no sangue",
+      "Apenas nos ossos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que são células haploides (n)?",
+    "a": [
+      "Células sem cromossomos",
+      "Células com dois conjuntos de cromossomos",
+      "Células com metade dos cromossomos da espécie",
+      "Células que não se dividem"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde encontramos células haploides?",
+    "a": [
+      "Em todas as células do corpo",
+      "Nos gametas (espermatozoides e óvulos)",
+      "Apenas no fígado",
+      "Apenas no coração"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que compõe o DNA?",
+    "a": [
+      "Proteínas e lipídios",
+      "Aminoácidos e RNA",
+      "Nucleotídeos formados por açúcar, fosfato e base nitrogenada",
+      "Glicose e água"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é uma função importante do DNA?",
+    "a": [
+      "Gerar energia direta para a célula",
+      "Determinar características hereditárias",
+      "Regular a temperatura corporal",
+      "Produzir lipídios"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a função do centrômero?",
+    "a": [
+      "Produzir RNA",
+      "Unir as cromátides irmãs",
+      "Copiar o DNA",
+      "Produzir proteínas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a função dos telômeros?",
+    "a": [
+      "Aumentar o tamanho do núcleo",
+      "Proteger as extremidades dos cromossomos",
+      "Dividir os cromossomos ao meio",
+      "Transportar ribossomos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é o papel da mitose no corpo humano?",
+    "a": [
+      "Produzir gametas",
+      "Crescimento, reparo e renovação celular",
+      "Produzir energia",
+      "Formar hormônios"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que ocorre na telófase da mitose?",
+    "a": [
+      "Os cromossomos se condensam",
+      "As fibras do fuso se formam",
+      "Os cromossomos chegam aos polos e reaparece a membrana nuclear",
+      "As cromátides se duplicam"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que ocorre na citocinese?",
+    "a": [
+      "Separação efetiva do citoplasma em duas células",
+      "Condensação dos cromossomos",
+      "Formação do fuso mitótico",
+      "Cruzamento de cromossomos"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O que acontece na prófase da mitose?",
+    "a": [
+      "Separação do citoplasma",
+      "Cromossomos se condensam e a membrana nuclear desaparece",
+      "Cromossomos se alinham no centro da célula",
+      "Cromátides irmãs se separam"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que ocorre na metáfase?",
+    "a": [
+      "Cromossomos duplicam",
+      "Cromossomos alinham-se no centro",
+      "Divisão do citoplasma",
+      "Formação da membrana nuclear"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que ocorre na anáfase?",
+    "a": [
+      "Cromossomos se alinham",
+      "Cromátides irmãs se separam e migram para os polos",
+      "O DNA se duplica",
+      "A célula aumenta de tamanho"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é a intérfase?",
+    "a": [
+      "Fase de divisão do citoplasma",
+      "Fase em que a célula cresce e duplica o DNA",
+      "Fase da separação dos cromossomos",
+      "Fase que ocorre apenas na meiose"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Por que a intérfase é importante?",
+    "a": [
+      "Porque reduz os cromossomos pela metade",
+      "Porque produz energia para a célula",
+      "Porque prepara a célula para a divisão",
+      "Porque elimina organelas"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que caracteriza a Meiose I?",
+    "a": [
+      "Separação das cromátides irmãs",
+      "Separação dos cromossomos homólogos",
+      "Divisão do citoplasma",
+      "Formação de duas células idênticas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que caracteriza a Meiose II?",
+    "a": [
+      "Separação de homólogos",
+      "Divisão do DNA pela metade",
+      "Separação das cromátides irmãs",
+      "Duplicação do DNA"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é uma diferença entre Meiose I e Meiose II?",
+    "a": [
+      "A Meiose II reduz o número de cromossomos",
+      "A Meiose I tem permutação, a Meiose II não",
+      "A Meiose I forma quatro células",
+      "A Meiose II duplica o DNA"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é espermatogênese?",
+    "a": [
+      "Formação de glóbulos vermelhos",
+      "Formação de quatro espermatozoides haploides",
+      "Formação de um único óvulo",
+      "Divisão da célula muscular"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é ovogênese?",
+    "a": [
+      "Formação de quatro gametas iguais",
+      "Produção de um óvulo e corpúsculos polares",
+      "Formação de quatro espermatozoides",
+      "Divisão de células da pele"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quantos gametas funcionais são produzidos na espermatogênese?",
+    "a": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Quantos gametas funcionais são produzidos na ovogênese?",
+    "a": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Como a meiose contribui para a variabilidade genética?",
+    "a": [
+      "Aumentando o número de cromossomos",
+      "Por permutação e segregação independente",
+      "Reduzindo mutações",
+      "Produzindo células idênticas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é o papel da meiose na formação de gametas?",
+    "a": [
+      "Produzir células diploides",
+      "Produzir células com DNA duplicado",
+      "Produzir células haploides para reprodução",
+      "Produzir células-tronco"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde ocorre a formação dos grãos de pólen nas plantas?",
+    "a": [
+      "No estigma",
+      "Na antera",
+      "No ovário",
+      "No fruto"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que o grão de pólen representa?",
+    "a": [
+      "O gameta feminino",
+      "A célula somática",
+      "O gametófito masculino",
+      "O zigoto"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde ocorre a formação dos óvulos nas plantas?",
+    "a": [
+      "No ovário",
+      "No estame",
+      "Nas pétalas",
+      "Nos frutos"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O que os óvulos representam na planta?",
+    "a": [
+      "As sementes maduras",
+      "O gametófito feminino",
+      "O fruto em formação",
+      "A raiz embrionária"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Diferencie matéria de energia: qual das opções apresenta apenas exemplos de matéria?",
+    "a": [
+      "Luz, calor e corrente elétrica",
+      "Ar, água e uma pedra",
+      "Vento, calor e radiação",
+      "Eletricidade, som e luz"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das alternativas apresenta apenas exemplos de energia?",
+    "a": [
+      "Madeira, ferro e oxigênio",
+      "Água, ar e gelo",
+      "Luz, calor e eletricidade",
+      "Solo, ar e água"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Fontes renováveis de energia são aquelas que:",
+    "a": [
+      "Se esgotam rapidamente",
+      "Não podem ser reproduzidas",
+      "Se renovam naturalmente",
+      "Só existem em alguns países"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é um exemplo de fonte não-renovável?",
+    "a": [
+      "Solar",
+      "Eólica",
+      "Geotérmica",
+      "Petróleo"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Qual é uma vantagem da energia solar?",
+    "a": [
+      "Libera grandes quantidades de poluentes",
+      "É inesgotável",
+      "Necessita combustão",
+      "Funciona apenas à noite"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é uma desvantagem da energia solar?",
+    "a": [
+      "Gera gases tóxicos",
+      "Depende da quantidade de sol disponível",
+      "Não pode ser instalada em cidades",
+      "É uma energia não-renovável"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A energia eólica é gerada por:",
+    "a": [
+      "Queima de madeira",
+      "Movimento da água",
+      "Movimento do vento",
+      "Radiação solar"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Um impacto ambiental associado à energia eólica é:",
+    "a": [
+      "Poluição da água",
+      "Emissão de gases tóxicos",
+      "Aumento da temperatura do ar",
+      "Possível colisão de aves com pás das turbinas"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Biomassa é obtida a partir de:",
+    "a": [
+      "Radiação solar",
+      "Materiais orgânicos",
+      "Rocha derretida",
+      "Energia do vento"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Uma vantagem da biomassa é:",
+    "a": [
+      "Não é renovável",
+      "Depende exclusivamente do vento",
+      "Aproveita resíduos orgânicos",
+      "Emite apenas vapor d’água"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma desvantagem do petróleo é:",
+    "a": [
+      "Não possui uso industrial",
+      "É infinito",
+      "Contribui para a poluição",
+      "É uma fonte renovável"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual dispositivo transforma energia elétrica em térmica?",
+    "a": [
+      "Ventilador",
+      "Calculator",
+      "Chuveiro elétrico",
+      "Rádio"
+    ],
+    "c": 2
+  },
+  {
+    "q": "A transformação de energia mecânica em elétrica ocorre em:",
+    "a": [
+      "Painéis solares",
+      "Turbinas e geradores",
+      "Baterias",
+      "Fogões"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a definição de energia nuclear?",
+    "a": [
+      "Energia liberada pela combustão de gás",
+      "Energia obtida pela fissão de átomos",
+      "Energia gerada pela luz solar",
+      "Energia proveniente do vento"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O principal risco da energia nuclear é:",
+    "a": [
+      "Baixa eficiência",
+      "Ruído excessivo",
+      "Acidentes e resíduos radioativos",
+      "Alto consumo de água"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma desvantagem da energia hidrelétrica é:",
+    "a": [
+      "Emissão de fumaça tóxica",
+      "Necessidade de vento constante",
+      "Inundação de áreas naturais",
+      "Grande gasto de combustíveis fósseis"
+    ],
+    "c": 2
+  },
+  {
+    "q": "A transformação de energia química em elétrica ocorre em:",
+    "a": [
+      "Painéis solares",
+      "Pilhas e baterias",
+      "Fogões a gás",
+      "Estufas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A matriz energética de um país representa:",
+    "a": [
+      "O preço médio da energia",
+      "O conjunto de fontes utilizadas para gerar energia",
+      "Apenas as fontes renováveis disponíveis",
+      "A quantidade de eletricidade usada nas residências"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das alternativas apresenta apenas fontes renováveis?",
+    "a": [
+      "Carvão e gás natural",
+      "Solar e hidrelétrica",
+      "Petróleo e diesel",
+      "Nuclear e carvão"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções apresenta uma fonte não-renovável e uma renovável, respectivamente?",
+    "a": [
+      "Solar e eólica",
+      "Hidrelétrica e biomassa",
+      "Petróleo e solar",
+      "Vento e carvão"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual tecnologia depende diretamente da força dos ventos?",
+    "a": [
+      "Turbina eólica",
+      "Transformador elétrico",
+      "Motor a combustão",
+      "Bateria portátil"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual transformação ocorre em um fogão elétrico?",
+    "a": [
+      "Mecânica → elétrica",
+      "Química → mecânica",
+      "Elétrica → térmica",
+      "Térmica → sonora"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Por que a hipófise é chamada de “glândula mestre”?",
+    "a": [
+      "Porque produz todos os hormônios do corpo",
+      "Porque controla outras glândulas endócrinas",
+      "Porque é a maior glândula do corpo",
+      "Porque produz hormônios apenas digestivos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das alternativas é uma função da hipófise?",
+    "a": [
+      "Regular os batimentos cardíacos",
+      "Produzir hormônios que estimulam o crescimento",
+      "Controlar o equilíbrio térmico",
+      "Armazenar glicose"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais hormônios são produzidos pelos ovários?",
+    "a": [
+      "Testosterona e melatonina",
+      "Tiroxina e adrenalina",
+      "Estrogênio e progesterona",
+      "Prolactina e insulina"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O estrogênio tem como principal função:",
+    "a": [
+      "Estimular a produção de leite",
+      "Regular o ciclo menstrual e desenvolver características femininas",
+      "Controlar o ritmo cardíaco",
+      "Produzir energia nas células"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A progesterona atua principalmente:",
+    "a": [
+      "No crescimento dos músculos",
+      "Na manutenção da gravidez e preparo do útero",
+      "No aumento da glicose sanguínea",
+      "Na produção de suor"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O hormônio FSH é responsável por:",
+    "a": [
+      "Estimular a ovulação",
+      "Estimular o crescimento dos folículos nos ovários",
+      "Aumentar a melatonina",
+      "Reduzir a produção de testosterona"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O hormônio LH tem como função:",
+    "a": [
+      "Interromper o ciclo menstrual",
+      "Estimular a ovulação e a produção de progesterona",
+      "Produzir leite materno",
+      "Diminuir a temperatura corporal"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual hormônio é responsável pelas mudanças da puberdade masculina?",
+    "a": [
+      "Estrogênio",
+      "Progesterona",
+      "Testosterona",
+      "Melatonina"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde a testosterona é produzida?",
+    "a": [
+      "Ovários",
+      "Pâncreas",
+      "Testículos",
+      "Medula óssea"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O estrogênio é importante no ciclo menstrual porque:",
+    "a": [
+      "Impede totalmente a ovulação",
+      "Estimula o espessamento do endométrio",
+      "Destrói células reprodutivas",
+      "Reduz a frequência cardíaca"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A tireoide tem como principal função:",
+    "a": [
+      "Regular o metabolismo",
+      "Controlar a respiração",
+      "Produzir sangue",
+      "Armazenar nutrientes"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Quais são os principais hormônios da tireoide?",
+    "a": [
+      "T3 e T4",
+      "FSH e LH",
+      "ADH e ocitocina",
+      "Insulina e glucagon"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual hormônio reduz a glicose no sangue?",
+    "a": [
+      "Glucagon",
+      "Testosterona",
+      "Insulina",
+      "Adrenalina"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual hormônio aumenta a glicose no sangue?",
+    "a": [
+      "Insulina",
+      "Glucagon",
+      "Melatonina",
+      "Progesterona"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A melatonina é produzida pela:",
+    "a": [
+      "Glândula pineal",
+      "Tireoide",
+      "Hipófise",
+      "Adrenal"
+    ],
+    "c": 0
+  },
+  {
+    "q": "A principal função da melatonina é:",
+    "a": [
+      "Regular o crescimento",
+      "Regular o sono e o ciclo circadiano",
+      "Controlar a pressão arterial",
+      "Aumentar o apetite"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual hormônio estimula o crescimento corporal?",
+    "a": [
+      "GH (hormônio do crescimento)",
+      "Melatonina",
+      "T3",
+      "Insulina"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual glândula produz o hormônio do crescimento?",
+    "a": [
+      "Tireoide",
+      "Hipófise",
+      "Pineal",
+      "Adrenal"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Durante o ciclo menstrual, o estrogênio:",
+    "a": [
+      "Diminui após a ovulação",
+      "Mantém-se constante o mês inteiro",
+      "Sobe apenas durante a gravidez",
+      "Some totalmente após o período fértil"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Durante o ciclo menstrual, a progesterona:",
+    "a": [
+      "Aumenta após a ovulação",
+      "Diminui após a ovulação",
+      "Não sofre alterações",
+      "É substituída pela insulina"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Uma mudança causada pelos hormônios sexuais na puberdade masculina é:",
+    "a": [
+      "Aumento da massa muscular",
+      "Crescimento dos ovários",
+      "Diminuição da altura",
+      "Redução de pelos corporais"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Uma mudança causada pelos hormônios femininos na puberdade é:",
+    "a": [
+      "Aumento da voz grave",
+      "Diminuição dos quadris",
+      "Desenvolvimento das mamas",
+      "Redução do tecido adiposo"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Os hormônios sexuais na puberdade são responsáveis por:",
+    "a": [
+      "Regular apenas a digestão",
+      "Promover características sexuais secundárias",
+      "Diminuir a produção de células reprodutivas",
+      "Aumentar os níveis de oxigênio no sangue"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é o principal papel dos ovários no sistema reprodutor feminino?",
+    "a": [
+      "Produzir leite",
+      "Produzir óvulos e hormônios",
+      "Produzir sangue",
+      "Controlar a temperatura corporal"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Além dos óvulos, os ovários produzem principalmente:",
+    "a": [
+      "Adrenalina e testosterona",
+      "Estrogênio e progesterona",
+      "GH e cortisol",
+      "Insulina e glucagon"
+    ],
+    "c": 1
+  },
+  {
+    "q": "As tubas uterinas são importantes porque:",
+    "a": [
+      "Produzem hormônios",
+      "Realizam a fecundação e transportam o óvulo",
+      "Produzem sangue menstrual",
+      "Armazenam urina"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Onde normalmente ocorre a fecundação?",
+    "a": [
+      "Vagina",
+      "Útero",
+      "Tubas uterinas",
+      "Ovário"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O útero tem como função principal:",
+    "a": [
+      "Produzir espermatozoides",
+      "Acomodar e nutrir o embrião",
+      "Controlar os hormônios da puberdade",
+      "Criar óvulos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Durante a gravidez, o útero:",
+    "a": [
+      "Diminui de tamanho",
+      "Permanece rígido",
+      "Aumenta e expande suas paredes",
+      "Se divide em duas partes"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é a função da vagina?",
+    "a": [
+      "Produzir hormônios",
+      "Ser o canal de passagem entre o útero e o meio externo",
+      "Realizar fecundação",
+      "Produzir gametas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A vagina também é importante porque:",
+    "a": [
+      "Armazena óvulos",
+      "Atua como canal de parto",
+      "Produz sangue menstrual",
+      "Produz leite materno"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A vulva corresponde a:",
+    "a": [
+      "Parte interna do útero",
+      "Toda a porção externa do sistema reprodutor feminino",
+      "Parte interna das tubas uterinas",
+      "Camada que cobre os ovários"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A diferença entre vulva e vagina é que:",
+    "a": [
+      "A vulva é interna e a vagina é externa",
+      "Ambas são externas",
+      "A vulva é externa e a vagina é interna",
+      "Ambas são internas"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual fase do ciclo menstrual envolve a descamação do endométrio?",
+    "a": [
+      "Ovulatória",
+      "Menstrual",
+      "Proliferativa",
+      "Lútea"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Na fase proliferativa do ciclo menstrual ocorre:",
+    "a": [
+      "A ovulação",
+      "A preparação do endométrio",
+      "A descamação completa",
+      "A formação do zigoto"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A fase ovulatória é marcada por:",
+    "a": [
+      "A liberação de um óvulo",
+      "A descamação do útero",
+      "O início da menstruação",
+      "A diminuição da progesterona"
+    ],
+    "c": 0
+  },
+  {
+    "q": "A fase lútea é caracterizada por:",
+    "a": [
+      "Baixa de progesterona",
+      "Aumento de progesterona para manter o endométrio",
+      "Liberação de óvulos",
+      "Crescimento de folículos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A progesterona tem como principal função:",
+    "a": [
+      "Engrossar o endométrio e prepará-lo para gravidez",
+      "Estimular a ovulação",
+      "Desenvolver características masculinas",
+      "Produzir leite"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O estrogênio atua principalmente em:",
+    "a": [
+      "Aumentar a pressão arterial",
+      "Desenvolver características femininas e preparar o útero",
+      "Diminuir a temperatura",
+      "Aumentar a glicose"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A testosterona é importante em:",
+    "a": [
+      "Controlar a digestão",
+      "Desenvolver características masculinas",
+      "Produzir leite materno",
+      "Aumentar a produção de progesterona"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Os testículos têm como principal função:",
+    "a": [
+      "Produzir óvulos",
+      "Produzir espermatozoides e testosterona",
+      "Armazenar urina",
+      "Regular o ciclo menstrual"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A próstata tem como função:",
+    "a": [
+      "Produzir testosterona",
+      "Produzir um líquido que nutre e protege os espermatozoides",
+      "Armazenar espermatozoides",
+      "Produzir adrenalina"
+    ],
+    "c": 1
+  },
+  {
+    "q": "As vesículas seminais produzem:",
+    "a": [
+      "Óvulos",
+      "Um líquido rico em nutrientes para o esperma",
+      "Leite materno",
+      "Urina"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A glândula bulbouretral (Cowper) tem como função:",
+    "a": [
+      "Produzir a maior parte do sêmen",
+      "Lubrificar a uretra antes da ejaculação",
+      "Produzir espermatozoides",
+      "Controlar a temperatura do escroto"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O epidídimo é responsável por:",
+    "a": [
+      "Produzir hormônios",
+      "Armazenar e amadurecer espermatozoides",
+      "Produzir líquido seminal",
+      "Formar o pênis"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O ducto deferente tem como função:",
+    "a": [
+      "Produzir espermatozoides",
+      "Transportar espermatozoides até a uretra",
+      "Produzir testosterona",
+      "Formar o sêmen"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é o caminho correto do espermatozoide até o óvulo?",
+    "a": [
+      "Testículo → Uretra → Ovário",
+      "Epidídimo → Ducto deferente → Uretra → Vagina → Útero → Tubas uterinas",
+      "Testículo → Próstata → Útero → Ovário",
+      "Vesículas seminais → Ovário → Útero"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Onde ocorre normalmente a fecundação?",
+    "a": [
+      "Interior do útero",
+      "Ovário",
+      "Tubas uterinas",
+      "Vagina"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O sêmen é composto por espermatozoides e:",
+    "a": [
+      "Leite e sangue",
+      "Líquidos produzidos por próstata, vesículas seminais e glândulas bulbouretrais",
+      "Somente água",
+      "Substâncias do estômago"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O movimento de rotação da Terra ocorre no sentido:",
+    "a": [
+      "Leste para oeste",
+      "Oeste para leste",
+      "Norte para sul",
+      "Sul para norte"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Por causa do sentido da rotação da Terra, o Sol aparenta nascer:",
+    "a": [
+      "No norte",
+      "No oeste",
+      "No sul",
+      "No leste"
+    ],
+    "c": 3
+  },
+  {
+    "q": "O pôr do Sol é observado no:",
+    "a": [
+      "Leste",
+      "Norte",
+      "Sul",
+      "Oeste"
+    ],
+    "c": 3
+  },
+  {
+    "q": "A alternância entre dia e noite ocorre porque:",
+    "a": [
+      "A Terra gira em torno do Sol",
+      "A Lua bloqueia a luz do Sol",
+      "A Terra gira em torno do próprio eixo",
+      "O Sol muda de posição no espaço"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Em qual movimento da Terra ocorre a divisão entre dias e noites?",
+    "a": [
+      "Translação",
+      "Rotação",
+      "Precessão",
+      "Revolução lunar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é a translação da Terra?",
+    "a": [
+      "Movimento em torno do próprio eixo",
+      "Movimento ao redor do Sol",
+      "Movimento da Lua ao redor da Terra",
+      "Movimento das marés"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quanto tempo leva aproximadamente a translação da Terra?",
+    "a": [
+      "30 dias",
+      "12 horas",
+      "365 dias",
+      "7 dias"
+    ],
+    "c": 2
+  },
+  {
+    "q": "A velocidade média da Terra em translação é aproximadamente:",
+    "a": [
+      "100 km/h",
+      "1.000 km/h",
+      "30.000 km/h",
+      "108.000 km/h"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Qual das alternativas apresenta corretamente uma das fases da Lua?",
+    "a": [
+      "Lua Azul",
+      "Lua Nova",
+      "Lua Escura",
+      "Lua Polar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a ordem correta das fases principais da Lua?",
+    "a": [
+      "Cheia → Crescente → Nova → Minguante",
+      "Nova → Crescente → Cheia → Minguante",
+      "Crescente → Nova → Minguante → Cheia",
+      "Minguante → Cheia → Crescente → Nova"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O ciclo lunar dura, em média:",
+    "a": [
+      "7 dias",
+      "14 dias",
+      "29 a 30 dias",
+      "60 dias"
+    ],
+    "c": 2
+  },
+  {
+    "q": "A gravidade da Lua afeta a Terra ao:",
+    "a": [
+      "Aumentar a temperatura do equador",
+      "Afastar o Sol",
+      "Controlar o movimento das marés",
+      "Impedir eclipses"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Por que a Lua influencia as marés?",
+    "a": [
+      "Porque emite luz própria",
+      "Porque é maior que a Terra",
+      "Porque sua gravidade atrai as águas dos oceanos",
+      "Porque se aproxima da Terra todos os meses"
+    ],
+    "c": 2
+  },
+  {
+    "q": "As marés são mais fortes durante Lua Cheia e Lua Nova porque:",
+    "a": [
+      "A Lua fica mais quente",
+      "A Terra para de girar",
+      "Sol, Terra e Lua ficam alinhados",
+      "A Lua fica mais distante"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que é um eclipse solar?",
+    "a": [
+      "A Terra bloqueia a luz da Lua",
+      "A Lua bloqueia a luz do Sol para a Terra",
+      "O Sol bloqueia a luz da Lua",
+      "O Sol gira ao redor da Lua"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Para ocorrer um eclipse solar, a Lua deve ficar:",
+    "a": [
+      "Ao lado da Terra",
+      "Entre a Terra e o Sol",
+      "Atrás da Terra",
+      "Em fase cheia"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O eclipse lunar ocorre quando:",
+    "a": [
+      "O Sol fica entre a Terra e a Lua",
+      "A Lua fica entre o Sol e a Terra",
+      "A Terra fica entre o Sol e a Lua",
+      "A Lua se aproxima da Terra"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como um eclipse lunar pode ser observado?",
+    "a": [
+      "Apenas com telescópios avançados",
+      "Apenas em uma pequena área da Terra",
+      "Em qualquer lugar da Terra onde seja noite",
+      "Apenas no hemisfério norte"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Durante um eclipse solar, por que algumas pessoas conseguem ver e outras não?",
+    "a": [
+      "Porque o Sol se move rapidamente",
+      "Porque a sombra da Lua atinge apenas partes específicas da Terra",
+      "Porque o eclipse dura vários dias",
+      "Porque a Terra gira mais devagar nesses dias"
+    ],
+    "c": 1
+  },
+  {
+    "q": "A variação da quantidade de luz em um eclipse solar ocorre devido a:",
+    "a": [
+      "Diferenças de temperatura",
+      "Movimentos das placas tectônicas",
+      "Tipos de nuvens",
+      "Regiões atingidas pela sombra e penumbra da Lua"
+    ],
+    "c": 3
+  },
+  {
+    "q": "O solstício de verão acontece quando:",
+    "a": [
+      "O Sol recebe menos luz",
+      "O Sol está no ponto de maior inclinação para um dos hemisférios",
+      "O dia e a noite possuem a mesma duração",
+      "A Terra está mais distante do Sol"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O solstício de inverno é marcado por:",
+    "a": [
+      "O maior dia do ano",
+      "O menor dia e a maior noite do ano",
+      "Igualdade entre dia e noite",
+      "A Lua Cheia mais brilhante"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que caracteriza os equinócios?",
+    "a": [
+      "O dia é muito maior que a noite",
+      "A noite dura 24 horas",
+      "Dias e noites têm a mesma duração",
+      "O Sol fica invisível"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Os equinócios de primavera e outono ocorrem aproximadamente em:",
+    "a": [
+      "Janeiro e dezembro",
+      "Junho e julho",
+      "Março e setembro",
+      "Abril e outubro"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Em qual evento astronômico o Sol atinge seu limite máximo de declinação em relação ao Equador?",
+    "a": [
+      "Equinócios",
+      "Solstícios",
+      "Eclipses",
+      "Marés vivas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "No solstício de verão, o hemisfério inclinado para o Sol recebe:",
+    "a": [
+      "Menos luz",
+      "A mesma quantidade de luz que o outro hemisfério",
+      "Mais luz e calor",
+      "Um eclipse parcial"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que ocorre no solstício de inverno?",
+    "a": [
+      "O Sol fica mais próximo da Terra",
+      "O hemisfério recebe menos luz",
+      "O dia dura mais",
+      "A Lua bloqueia a luz solar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Pichu tem massa 2 kg; usando g = 10 m/s², qual é seu peso em newtons?",
+    "a": [
+      "10 N",
+      "15 N",
+      "20 N",
+      "25 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Pikachu pesa 6 kg; usando g = 10 m/s², qual é seu peso em newtons?",
+    "a": [
+      "40 N",
+      "50 N",
+      "60 N",
+      "70 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Um coco cai e leva 2,0 s para atingir o solo. Usando g = 10 m/s², qual era a altura do coqueiro (m)?",
+    "a": [
+      "10 m",
+      "20 m",
+      "30 m",
+      "40 m"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Um Pikachu cai livremente por 5,0 s; usando g = 10 m/s², qual sua velocidade final (m/s)?",
+    "a": [
+      "30 m/s",
+      "40 m/s",
+      "50 m/s",
+      "60 m/s"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma barra atinge velocidade de 250 m/s ao tocar o solo. Usando g = 10 m/s², quanto tempo ela caiu (s)?",
+    "a": [
+      "15 s",
+      "20 s",
+      "25 s",
+      "30 s"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Um balde é solto do andaime e demora 2,0 s a cair. Usando g = 10 m/s², qual é a altura do andaime (m)?",
+    "a": [
+      "10 m",
+      "15 m",
+      "20 m",
+      "25 m"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma bola é solta e leva 4,0 s até o chão. Usando g = 10 m/s², a que altura estava o parapeito (m)?",
+    "a": [
+      "40 m",
+      "60 m",
+      "80 m",
+      "100 m"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma pessoa tem massa média 70 kg. Qual é seu peso na Terra usando g = 9,8 m/s²?",
+    "a": [
+      "450 N",
+      "686 N",
+      "700 N",
+      "900 N"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Mesma pessoa (70 kg): qual é seu peso na Lua (g = 1,6 m/s²)?",
+    "a": [
+      "80 N",
+      "90 N",
+      "112 N",
+      "150 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Mesma pessoa (70 kg): qual é seu peso em Marte (g = 3,7 m/s²)?",
+    "a": [
+      "150 N",
+      "200 N",
+      "259 N",
+      "300 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O Tesla Roadster tem massa ≈ 1300 kg. Qual seu peso na Terra (g = 9,8 m/s²)?",
+    "a": [
+      "8.900 N",
+      "9.800 N",
+      "12.000 N",
+      "12.740 N"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Mesmo Tesla (1300 kg): qual seria seu peso em Marte (g = 3,7 m/s²)?",
+    "a": [
+      "2.000 N",
+      "3.000 N",
+      "4.000 N",
+      "4.810 N"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Crocodilo de 1500 kg: qual é seu peso na Terra (g = 9,8 m/s²)?",
+    "a": [
+      "10.500 N",
+      "12.000 N",
+      "14.700 N",
+      "15.500 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Elefante de 5000 kg: qual é seu peso na Terra (g = 9,8 m/s²)?",
+    "a": [
+      "30.000 N",
+      "40.000 N",
+      "45.000 N",
+      "49.000 N"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Baleia-azul de 150.000 kg: qual é seu peso na Terra (g = 9,8 m/s²)?",
+    "a": [
+      "1.200.000 N",
+      "1.300.000 N",
+      "1.470.000 N",
+      "1.600.000 N"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Um objeto em queda livre dura 6,0 s até o impacto. Usando g = 10 m/s², qual é sua velocidade final (m/s)?",
+    "a": [
+      "40 m/s",
+      "50 m/s",
+      "60 m/s",
+      "70 m/s"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Uma bigorna de 300 kg é solta e leva 3,0 s para atingir o solo. Usando g = 10 m/s², qual é a altura do penhasco (m)?",
+    "a": [
+      "30 m",
+      "45 m",
+      "60 m",
+      "90 m"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Um tijolo de 2 kg cai de uma construção de 45 m. Usando g = 10 m/s², quanto tempo demora até tocar o chão (s)?",
+    "a": [
+      "2 s",
+      "3 s",
+      "4 s",
+      "5 s"
+    ],
+    "c": 1
+  }
+]
